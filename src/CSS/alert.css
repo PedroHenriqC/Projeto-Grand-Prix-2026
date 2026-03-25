@@ -1,0 +1,25 @@
+.alert {
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* ALERTA CRÍTICO */
+.alert.critico {
+  background: #dc2626;
+  animation: pulse 1s infinite;
+}
+
+/* ALERTA MÉDIO */
+.alert.medio {
+  background: #facc15;
+  color: black;
+}
+
+/* animação */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
