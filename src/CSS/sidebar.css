@@ -1,0 +1,52 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #111827;
+  padding: 20px;
+  position: fixed;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sidebar li:hover,
+.sidebar .active {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 30px;
+}
+
+/* TEXTO (MAIOR) */
+.brand {
+  font-size: 26px;   /* 🔥 maior */
+  font-weight: bold;
+
+  background: linear-gradient(90deg, #0086BF, #84C340);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* LOGO (MENOR) */
+.logo img {
+  width: 120px;   /* 👈 menor que o texto */
+  height: auto;
+  margin-left: -10px;
+  margin-top: 6px;
+}
